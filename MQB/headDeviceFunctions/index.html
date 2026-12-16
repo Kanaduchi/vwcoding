@@ -2483,8 +2483,8 @@ FINISHED — You can now remove SD Card
 <div class="admonition warning">
 <p>Может случиться так, что файлы FEC все еще находятся в буфере в устройстве и все еще доступны после перезагрузки.<br />
 Их, возможно, придется удалить несколько раз, пока они не станут недоступны в устройстве после перезагрузки.  </p>
-<p>rm -RVf /Persistence/SWaP/ppw/<em><br />
-rm -RVf /Persistence/SWaP/illegal/</em>  </p>
+<p>rm -RVf /Persistence/SWaP/ppw/*<br />
+rm -RVf /Persistence/SWaP/illegal/*  </p>
 <p>После этого можно импортировать исправленный файл FEC.  </p>
 <p>cp -VRf /sdc1/*.fec /Persistence/SWaP/pg/  </p>
 <p>После ввода команд обязательна полная перезагрузка.</p>
